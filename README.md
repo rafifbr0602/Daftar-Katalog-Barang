@@ -93,7 +93,17 @@ pc-gear/
 ├── register.php
 └── style.css
 ```
- 
+
+## Dokumentasi Proyek
+
+| Dokumentasi | Keterangan/Link |
+|---|---|
+| Dokumen SRS |  |
+| Diagram Sistem |  |
+| UI Design |  |
+| Wireframe |  |
+| Dokumentasi Google Drive |  |
+
 ## Struktur Database
  
 | Tabel | Isi |
