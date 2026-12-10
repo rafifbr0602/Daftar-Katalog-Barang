@@ -131,7 +131,7 @@ Secara bawaan, kode QR berjalan dalam **mode demo**. Untuk memakai QRIS toko, is
 | Nama | NPM |
 |---|---|
 | Rafi Febriwan | 202343501643 |
-| Zul Alfian | 202343501619 |
+| Zul Afian Ramadiansyah| 202343501619 |
 | Devin Fariz | 202343501642 |
  
 ## Kontak
