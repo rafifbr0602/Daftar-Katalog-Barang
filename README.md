@@ -123,6 +123,16 @@ Secara bawaan, kode QR berjalan dalam **mode demo**. Untuk memakai QRIS toko, is
 - Output di-escape untuk mencegah XSS
 - Akses halaman dibatasi berdasarkan peran (admin dan pembeli)
 - Unggahan gambar divalidasi tipe dan ukurannya, dan eksekusi PHP di folder `uploads` diblokir
+
+  ## Tim Pengembang
+
+**PC GEAR — Kelompok 7**
+
+| Nama | NPM |
+|---|---|
+| Rafi Febriwan | 202343501643 |
+| Zul Alfian | 202343501619 |
+| Devin Fariz | 202343501642 |
  
 ## Kontak
  
@@ -130,3 +140,13 @@ Secara bawaan, kode QR berjalan dalam **mode demo**. Untuk memakai QRIS toko, is
 - Email: halopcgear@gmail.com
 - Instagram: @pcgear.id
 - Alamat: Jl. Raya Ciracas No. 10, Jakarta (buka setiap hari, 09.00–20.00 WIB)
+
+  ## Repository
+
+[GitHub — PC GEAR](https://github.com/rafifbr0602/Daftar-Katalog-Barang)
+
+<div align="center">
+
+**PC GEAR**
+
+Find Your Gear,Build Your Future.
